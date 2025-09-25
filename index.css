@@ -1,5 +1,103 @@
 html, body {
+    height: 100vh;
     margin: 0;
     padding: 0;
+    font-family: "Source Sans 3", sans-serif;
+    max-width: 450px;
+    margin: 0 auto;
 }
 
+body{
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    background-color: #EDEDED;
+    flex-grow: 1;
+}
+
+/* ======Header====== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: solid 2px #C6C6C6;
+}
+
+.main-logo {
+    width: 127px;
+    margin-left: 11px;
+    padding-bottom: 11px;
+}
+
+.profile-avatar {
+    width: 45px;
+    margin: 16px;
+    border-radius: 50%;
+}
+
+/* ======Post====== */
+.post-container{
+    background-color: white;
+    margin-bottom: 30px;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+}
+
+.profile-avatar-post {
+    width: 45px;
+    border-radius: 50%;
+    margin-left: 10px;
+    margin-right: 7px;
+}
+
+.username-container {
+    padding: 10px 0;
+}
+
+.username {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 20px;
+    
+}
+
+.username-location{
+    margin: 0;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 20px;
+}
+
+.post-img {
+    width: 100%;
+}
+
+.post-description {
+    padding: 10px 10 20px 10;
+}
+
+.react-icon {
+    width: 30px;
+    margin-right: 6px;
+}
+
+.likes-text {
+    margin: 0;
+    font-size: 20px;
+}
+
+.comments-text {
+    margin: 0;
+    margin-top: 10px;
+    font-weight: 400;
+}
+
+.comments-text__username {
+    font-weight: 700;
+}

@@ -27,4 +27,29 @@ const posts = [
         likes: 152
     }
 ]
+const mainContainerEl = document.getElementById("main-container")
 
+for ( let i = 0; i < posts.length; i++ ) {
+    mainContainerEl.innerHTML += `
+    
+        <section class="post-container">
+                <div class="post-header">
+                    <img class="profile-avatar-post" src="${posts[i].avatar}" alt="Van Ghog Profile Pic">
+                    <div class="username-container">
+                        <h2 class="username">${posts[i].name}</h2>
+                        <h3 class="username-location">${posts[i].location}Location</h3>
+                    </div>
+                </div>
+                <img class="post-img" src="${posts[i].post}" alt="Self portrait of Van Ghog.">
+                <div class="post-description">
+                    <img class="react-icon" src="images/icon-heart.png" alt="">
+                    <img class="react-icon" src="images/icon-comment.png" alt="">
+                    <img class="react-icon" src="images/icon-dm.png" alt="">
+                    
+                    <h4 class="likes-text">${posts[i].likes} likes</h4>          
+                    <h4 class="comments-text"><span class="comments-text__username">${posts[i].username}</span> ${posts[i].comment}</h4>          
+                </div>      
+            </section>
+    
+    `
+}
